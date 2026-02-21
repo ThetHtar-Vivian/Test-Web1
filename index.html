@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cat with Balloons</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="background-container">
+    <!-- Floating balloons behind the card -->
+<div class="background-container">
+  <img src="images/balloon1.png" class="balloon balloon1" alt="Balloon">
+  <img src="images/balloon2.png" class="balloon balloon2" alt="Balloon">
+  <img src="images/balloon3.png" class="balloon balloon3" alt="Balloon">
+  <img src="images/balloon3.png" class="balloon balloon4" alt="Balloon">
+  <img src="images/balloon3.png" class="balloon balloon5" alt="Balloon">
+</div>
+
+  </div>
+
+  <div class="page-wrapper">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="play.html">Play</a>
+      <a href="how-to-play.html">How to Play</a>
+      <a href="about.html">About</a>
+    </nav>
+
+    <main class="page">
+      <section class="card center">
+        <!-- Cat GIF Preview -->
+        <img src="images/pixel-cat.gif" alt="Cat with Balloons" class="cat-preview" />
+
+        <!-- Title with floating animation -->
+        <h1 class="title">Cat with Balloons</h1>
+        <p>Help the cat float through a colorful sky!</p>
+
+        <!-- High Score -->
+        <div class="high-score-card">
+          <span>High Score:</span>
+          <span id="highScore">0</span>
+        </div>
+
+        <!-- Play Button -->
+        <a class="button" href="play.html">
+          Play Now 🎈
+        </a>
+
+        <!-- Subtle confetti inside card -->
+        <div class="confetti-container">
+          <div class="confetti c1"></div>
+          <div class="confetti c2"></div>
+          <div class="confetti c3"></div>
+          <div class="confetti c4"></div>
+          <div class="confetti c5"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    document.getElementById("highScore").textContent =
+      localStorage.getItem("highScore") || 0;
+  </script>
+</body>
+</html>

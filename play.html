@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Play – Data Diver</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="background-container"></div>
+
+  <div class="page-wrapper">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="play.html">Play</a>
+      <a href="how-to-play.html">How to Play</a>
+      <a href="about.html">About</a>
+    </nav>
+
+    <main class="page">
+      <div class="game-card">
+        <!-- <canvas id="gameCanvas" width="500" height="750"></canvas> -->
+          <canvas id="gameCanvas" ></canvas>
+  <!-- <div class="sparkles-container"></div> -->
+        <div class="game-ui">
+          <p id="scoreDisplay">Score: 0</p>
+          <button id="restartBtn">Sound: ON</button>
+        </div>
+
+        <!-- Start and Game Over overlays will be injected by JS -->
+      </div>
+    </main>
+  </div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.10.2/lottie.min.js"></script>
+
+
+  <script src="js/game.js"></script>
+</body>
+</html>
